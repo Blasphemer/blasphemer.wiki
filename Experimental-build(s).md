@@ -23,3 +23,4 @@ E1M2: Cacowad
 Staff replacement: BigProjectAlone  
 Wand replacement: Blox  
 Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
+Firemace projectiles, gargoyles projectiles replacements: Protox
