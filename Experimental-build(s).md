@@ -14,7 +14,7 @@ E1M9: original by Protox, edited by Cacowad
 E2M1-8: Cacowad  
 E2M9: original by Rellik (Conversion by Jute), edited by Cacowad  
 E3M1: original by Hellbent (Conversion by Jute)  
-E3M3: Protox  
+E3M2-3: Protox  
 
 New resources Blasphemer IWAD credits (WIP):  
 Torch replacements: SuperSomariDX  
