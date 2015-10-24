@@ -18,9 +18,10 @@ E3M2-3: Protox
 
 New resources Blasphemer IWAD credits (WIP):  
 Torch replacements: SuperSomariDX  
-E1M1: Angry Saint  
-E1M2: Cacowad  
-Staff replacement: BigProjectAlone  
+E1M1 (Tomb of the blasphemer): Angry Saint  
+E1M2 (Grim awakening): Cacowad 
+E3M7 (Fiery domus): Cacowad 
+Staff, golem, knight and corresponding projectiles replacements: BigProjectAlone  
 Wand replacement: Blox  
 Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
-Firemace projectiles, gargoyles projectiles replacements: Protox
+Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox
