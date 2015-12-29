@@ -24,5 +24,5 @@ E3M7 (Fiery domus): Cacowad
 Staff, golem, knight and corresponding projectiles replacements: BigProjectAlone  
 Wand replacement: Blox  
 Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
-Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox
+Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox  
 New playpal, colormap and tinttab lumps: Da Werecat
