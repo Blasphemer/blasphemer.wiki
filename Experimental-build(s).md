@@ -25,4 +25,5 @@ Staff, golem, knight and corresponding projectiles replacements: BigProjectAlone
 Wand replacement: Blox  
 Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
 Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox  
-New playpal, colormap and tinttab lumps: Da Werecat
+New playpal, colormap and tinttab lumps: Da Werecat  
+New player sprite: Reinaldo "Horror Movie Guy"
