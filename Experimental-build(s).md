@@ -1,7 +1,7 @@
 This page will be updated with the most recent unofficial build(s) of the wad. Those links are subjected to change at any moment:
 
 Blasphemer IWAD:
-http://www.mediafire.com/download/s107fyxu76y484s/BLASPHEM.zip
+http://www.mediafire.com/download/9r92wicvzcq2c6s/BLASPHEM.zip
 
 Blasphemer deathmatch PWAD:
 http://www.mediafire.com/download/2kwrbvjye8e67yq/BlasphDM.zip
