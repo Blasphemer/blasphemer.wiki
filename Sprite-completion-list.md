@@ -1,5 +1,3 @@
-# Sprite Completion List #
-
 _NB: this list has not been finished yet_
 
   * ? - Nothing done.  Anything in this slot now is only a placeholder.
