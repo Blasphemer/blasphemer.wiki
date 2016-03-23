@@ -1,5 +1,3 @@
-# Map Completion List   
-
   * ? - Nothing done.  Anything in this slot now is only a placeholder.
   * ç - Something is done but should be replaced or heavily reworked.
   * ° - Someone has shown work but nothing was submitted.
