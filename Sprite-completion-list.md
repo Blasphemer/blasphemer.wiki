@@ -19,7 +19,7 @@ _NB: this list has not been finished yet_
     * Frames D-F, empowered idle
     * Frames G-H, empowered melee attack
   * Weapon 1b: GAUN § ! (eriance)
-  * Weapon 2: GWND § !
+  * Weapon 2: GWND § ! (Blox)
     * Frame A, idle
     * Frames B-D, attack
   * Weapon 2 effect 1: PUF2 @
