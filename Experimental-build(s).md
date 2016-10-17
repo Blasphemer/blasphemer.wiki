@@ -1,10 +1,10 @@
 This page will be updated with the most recent unofficial build(s) of the wad. Those links are subjected to change at any moment:
 
 Blasphemer IWAD:
-http://www.mediafire.com/download/9r92wicvzcq2c6s/BLASPHEM.zip
+https://drive.google.com/open?id=0B5rMkuUj5h_gYWMzYmZtM1V3ZWc
 
 Blasphemer deathmatch PWAD:
-http://www.mediafire.com/download/2kwrbvjye8e67yq/BlasphDM.zip
+https://drive.google.com/open?id=0B5rMkuUj5h_gOEJFb1ZacTBjUUU
 
 Credits BlasphDM:  
 E1M1-6: Protox  
@@ -17,7 +17,7 @@ E3M1: original by Hellbent (Conversion by Jute)
 E3M2-3: Protox  
 
 New resources Blasphemer IWAD credits (WIP):  
-Torch replacements, various sounds (stfhit,blssht,phosht,phopow,ramphit,ramrain,bounce,hrnsht,stfcrk) : SuperSomariDX  
+Torch replacements, various sounds (stfhit, blssht, phosht, phopow, ramphit, ramrain, bounce, hrnsht, stfcrk, IMPAT1, IMPDTH,  IMPPAI, IMPSIT, PHOHIT, HRNSHT, MUMPAI, MUMSIT, MUMDTH, MUMAT1, MUMHED, HRNPOW, WIZSIT, HEDAT1, HEDAT2, HEDAT3, LOBHIT, BLSHIT, LOBPOW), various sprites (FX09A0 FX09B0 FX02A0-FX02E0) : SuperSomariDX  
 E1M1 (Tomb of the blasphemer): Angry Saint  
 E1M2 (Grim awakening): Cacowad  
 E3M7 (Fiery domus): Cacowad  
@@ -26,4 +26,4 @@ Wand replacement: Blox
 Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
 Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox  
 New playpal, colormap and tinttab lumps: Da Werecat  
-New player sprite: Reinaldo "Horror Movie Guy"
+New player sprite, Dummy multiplayer portraits (facea0-facea3 faceb0-faceb3): Reinaldo "Horror Movie Guy"
