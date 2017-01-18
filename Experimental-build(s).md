@@ -18,12 +18,17 @@ E3M2-3: Protox
 
 New resources Blasphemer IWAD credits (WIP):  
 Torch replacements, various sounds (stfhit, blssht, phosht, phopow, ramphit, ramrain, bounce, hrnsht, stfcrk, IMPAT1, IMPDTH,  IMPPAI, IMPSIT, PHOHIT, HRNSHT, MUMPAI, MUMSIT, MUMDTH, MUMAT1, MUMHED, HRNPOW, WIZSIT, HEDAT1, HEDAT2, HEDAT3, LOBHIT, BLSHIT, LOBPOW), various sprites (FX09A0 FX09B0 FX02A0-FX02E0) : SuperSomariDX  
+Various sounds (BSTACT, BSTDTH, BSTPAI, BSTSIT, BURN, CHICACT, CHICATK, CHICDTH, CHICPAI, CHICPK1, CHICPK2, CHICPK3, GIBDTH, HEDACT, HEDDTH, HEDPAI, HEDSIT, PLRCDTH, PLRWDTH, RIPSLOP): Jute
 E1M1 (Tomb of the blasphemer): Angry Saint  
 E1M2 (Grim awakening): Cacowad  
 E3M7 (Fiery domus): Cacowad  
-Staff, golem, knight and corresponding projectiles replacements: BigProjectAlone  
+Staff, golem, sabreclaw and corresponding projectiles replacements: BigProjectAlone  
+Waredragon, knight, iron lich, ophidian: Freedoom team (full credit coming soon)
 Wand replacement: Blox  
 Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
 Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox  
 New playpal, colormap and tinttab lumps: Da Werecat  
+Filled in waredragon's projectile A\B\C frames, gasbang explosions using Freedoom assets (full credit coming soon) 
+
 New player sprite, Dummy multiplayer portraits (facea0-facea3 faceb0-faceb3): Reinaldo "Horror Movie Guy"
+
