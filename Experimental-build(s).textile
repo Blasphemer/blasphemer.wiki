@@ -1,0 +1,80 @@
+This page will be updated with the most recent unofficial build(s) of the wad. Those links are subjected to change at any moment:
+
+Blasphemer IWAD:
+https://drive.google.com/open?id=0B5rMkuUj5h_gYWMzYmZtM1V3ZWc
+
+Blasphemer deathmatch PWAD:
+https://drive.google.com/open?id=0B5rMkuUj5h_gOEJFb1ZacTBjUUU
+
+Credits BlasphDM:  
+E1M1-6: Protox  
+E1M7: original by Jute Gyte, edited by Protox  
+E1M8: original by Rellik (Conversion by Jute), edited by Protox  
+E1M9: original by Protox, edited by Cacowad  
+E2M1-8: Cacowad  
+E2M9: original by Rellik (Conversion by Jute), edited by Cacowad  
+E3M1: original by Hellbent (Conversion by Jute)  
+E3M2-3: Protox  
+
+Blasphemer IWAD maplist, credits and changes:
+
+Maps and authors (first and second episode):
+
+E1M1 - Death of the Blasphemer, by Angry Saint
+E1M2 - Grim awakening, by Cacowad
+E1M3 - Town of Aquafort, by SFoZ911
+E1M4 - The Sewers, by Steve Parker
+E1M5 - ?, by Snarboo
+E1M6 - Khazad-dum, by Philippe lesire
+E1M7 - Lucifer's Spell, by Paul Corfiatis
+E1M8 - Bravado, by Brad Kiefer
+E1m9 - PLACEHOLDER
+
+E2M1 - ?, by Owen "Sarge Baldy" Lloyd
+E2M2 - Torture, by Chris Lutz
+E2M3 - Evil Ruins, by Samian and Cacowad
+E2M4 - ?, by Ryathaen
+E2M5 - Breeze, by Brad Kiefer
+E2M6 - Brave, by Brad Kiefer
+E2M7 - Fiery domus, Cacowad
+E2m8 - Obsidian fort, Cacowad
+E2m9 - PLACEHOLDER
+
+The following maps were modified from the originals:
+
+E1M2 - Grim awakening, by Cacowad => modified starting area
+E1M3 - Town of Aquafort, by SFoZ911 => sound sequences were removed
+E1M4 - The Sewers, by Steve Parker => minor textures touch-up(^), iron liches removed, maulotaurus removed, need some more retexturing(^)
+E1M5 - ???, by Snarboo => iron lich removed
+E1M6 - Khazad-dum, by Philippe lesire => additional textures were removed
+E1M7 - Lucifer's Spell, by Paul Corfiatis => sound sequences were removed, green key\blue key areas rebalanced(^)
+E1M8 - Bravado, by Brad Kiefer => d'sparil replaced with iron liches, good candidate for this slot (^)
+E2M2 - Torture, by Chris Lutz => added missing crossbow
+E2M3 - Evil Ruins, by Samian and Cacowad => newly added
+E2M5 - Breeze, by Brad Kiefer => removed maulotaurus
+E2M6 - Brave, by Brad Kiefer => maulotaurus replaced with warrion ghosts\iron liches, some layout changes(^), progression clarity improved(^)
+E2M7 - Fiery domus, Cacowad => maulotaurus replaced with iron liches
+E2m8 - Obsidian fort, Cacowad => New map! now limit removing!
+
+(^) = may need further work.
+
+
+New resources Blasphemer IWAD credits (WIP):  
+Torch replacements, various sounds (stfhit, blssht, phosht, phopow, ramphit, ramrain, bounce, hrnsht, stfcrk, IMPAT1, IMPDTH,  IMPPAI, IMPSIT, PHOHIT, HRNSHT, MUMPAI, MUMSIT, MUMDTH, MUMAT1, MUMHED, HRNPOW, WIZSIT, HEDAT1, HEDAT2, HEDAT3, LOBHIT, BLSHIT, LOBPOW), various sprites (FX09A0 FX09B0 FX02A0-FX02E0) : SuperSomariDX  
+
+Various sounds (BSTACT, BSTDTH, BSTPAI, BSTSIT, BURN, CHICACT, CHICATK, CHICDTH, CHICPAI, CHICPK1, CHICPK2, CHICPK3, GIBDTH, HEDACT, HEDDTH, HEDPAI, HEDSIT, PLRCDTH, PLRWDTH, RIPSLOP):Jute  
+
+Staff, golem, sabreclaw and corresponding projectiles replacements: BigProjectAlone  
+Waredragon: Scuba Steve  
+knight: Leileilol  
+Iron lich, ophidian: Nightfang  
+New imp sprites: Cwolf  
+Wand replacement: Blox  
+Phoenix Rod, necromantic gauntlets, firemace replacements: Eriance  
+Firemace projectiles, gargoyles projectiles, knight's placeholder projectile replacements: Protox  
+New playpal, colormap and tinttab lumps: Da Werecat  
+Filled in waredragon's projectile A\B\C frames: Espi  
+Filled gasbang explosion frames using Freedoom assets  
+New player sprite, Dummy multiplayer portraits (facea0-facea3 faceb0-faceb3): Reinaldo "Horror Movie Guy"  
+
+
