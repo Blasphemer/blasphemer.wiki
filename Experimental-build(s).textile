@@ -24,7 +24,7 @@ E1M1 - Death of the Blasphemer, by Angry Saint
 E1M2 - Grim awakening, by Cacowad
 E1M3 - Town of Aquafort, by SFoZ911
 E1M4 - The Sewers, by Steve Parker
-E1M5 - ?, by Snarboo
+E1M5 - Forgotten Stronghold, by Snarboo
 E1M6 - Khazad-dum, by Philippe lesire
 E1M7 - Lucifer's Spell, by Paul Corfiatis
 E1M8 - Bravado, by Brad Kiefer
@@ -33,7 +33,7 @@ E1m9 - PLACEHOLDER
 E2M1 - ?, by Owen "Sarge Baldy" Lloyd
 E2M2 - Torture, by Chris Lutz
 E2M3 - Evil Ruins, by Samian and Cacowad
-E2M4 - ?, by Ryathaen
+E2M4 - White Citadel, by Ryathaen
 E2M5 - Breeze, by Brad Kiefer
 E2M6 - Brave, by Brad Kiefer
 E2M7 - Fiery domus, Cacowad
