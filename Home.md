@@ -5,9 +5,7 @@ Blasphemer aims to create a free content package for the Heretic engine, with a 
 Those interested in contributing should check the "Wiki" and "Issues" sections for more information.  If you have work to contribute, or have contributed in the past and want to be considered for commit access, contact the project maintainers.
 
 It is preferable to handle bug reports via the "Issues" section of this site rather than forum posts elsewhere.
-
-Forum: http://teamhellspawn.com/phpBB2/viewforum.php?f=15  
-IRC: irc.zandronum.com #Blasphemer  
+  
 Doomworld thread: https://www.doomworld.com/vb/freedoom/70732-blasphemer-discussion/
 
 Screenshots:
