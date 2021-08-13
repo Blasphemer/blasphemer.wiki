@@ -33,6 +33,7 @@ Blasphemer has been found to work with minor issues on the following engines:
   * ZDoom                - Might not have correct color effects
   * Vavoom               - Does not have correct invulnerability colors
   * Heretic+             - Will not have correct messages
+  * Crispy-Heretic       - Incorrect transitions messages
 
 Blasphemer has been found to have unacceptable problems on the following engines:
   * ReMood               - Prone to crashes (not Blasphemer specific)
