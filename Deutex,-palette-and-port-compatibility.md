@@ -50,5 +50,5 @@ We have no information on running Blasphemer under the following ports, but will
 
 Blasphemer is planned to have support for the following ports in the future if it proves feasible, but currently does not:
 
-  * Chocolate-Heretic
+  * Chocolate-Heretic: - a patch has been made for limit removing purposes, use at your own risk: http://www.geocities.ws/catodemos/blasphemer/chocolate-heretic-plus-dpf.patch
   * HHeretic
