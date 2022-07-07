@@ -59,15 +59,15 @@ _NB: this list has not been finished yet_
   * Player sprite: PLAY & (horrormovieguy)  
 
 ## Monster Sprites ##
-  * Walking grunt (melee, with seeking projectile added for "elite" version): MUMM § ~ (bigprojectalone)
-  * Flying grunt (melee slam for standard, weak projectile for elite): IMPX § projectile only (protox)
-  * "Jack of all trades" enemy (standard and ghostly versions): KNIG § ~ (bigprojectalone)
-  * Fast melee enemy: CLNK ?
+  * Walking grunt (melee, with seeking projectile added for "elite" version): MUMM § (Rei)
+  * Flying grunt (melee slam for standard, weak projectile for elite): IMPX § projectile only (Rei)
+  * "Jack of all trades" enemy (standard and ghostly versions): KNIG § ~ (LeiLeilol)
+  * Fast melee enemy: CLNK § ~ (bigprojectalone)
   * Mid-level ranged enemy: BEAS ?
   * Mid-level flying enemy (spread shot attack): WZRD & (NMN)
   * High-HP enemy (stream shot ranged, no melee): SNKE ?
   * E1 end boss / miniboss 1 (sorcerous attacks): HEAD ?
-  * E2 end boss / miniboss 2 (high power attacks): MNTR ?
+  * E2 end boss / miniboss 2 (high power attacks): MNTR &
   * E3 end boss / final boss (phase 1): SRCR ?
   * E3 end boss / final boss (phase 2): SOR2 ?  
 
